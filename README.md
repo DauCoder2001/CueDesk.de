@@ -16,6 +16,7 @@ Die App selbst liegt unter https://app.cuedesk.de (Repository `cuedesk-app`).
 | `turnierpilot.html` | TurnierPilot für Windows, Download aus `DauCoder2001/turnierpilot` |
 | `kontakt.html` | Kontaktformular (App) und E-Mail |
 | `404.html` | Fehlerseite (absolute Pfade, weil sie unter jeder Adresse erscheint) |
+| `assets/verein.js` | nur auf der Fehlerseite: zeigt bei der Web-Adresse eines Vereins einen Hinweis auf den Verein (fragt die Datenbank von app.cuedesk.de) |
 | `assets/stil.css` | gemeinsame Gestaltung |
 | `assets/turnierpilot.js` | holt Version, Installer und Änderungen des neuesten TurnierPilot-Releases von GitHub |
 | `assets/seite.js` | **Versionsnummer** (`VERSION`), Menü, Jahr im Fuß |

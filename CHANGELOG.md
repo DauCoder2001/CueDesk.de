@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## 1.9.0 – 28.12.2026
+
+- Web-Adresse eines Vereins (z. B. www.cuedesk.de/musterverein): Statt „Diese Seite gibt es nicht“ steht dort der Name des Vereins mit dem Hinweis, dass er CueDesk nutzt, hier aber keine eigenen Inhalte bereitstellt. Hat der Verein eine Homepage eingetragen, führt ein Knopf dorthin. Alle anderen falschen Adressen zeigen weiter die Fehlerseite
+
 ## 1.8.1 – 10.11.2026
 
 - TurnierPilot: Hinweis „Ohne Gewähr“ im Abschnitt „Installieren und aktuell halten“ (kostenlos, privat entwickelt, Haftung nur bei Vorsatz und grober Fahrlässigkeit, Daten zusätzlich sichern)
