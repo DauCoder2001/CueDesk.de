@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## 1.9.1 – 30.12.2026
+
+- **Scoreboards**: Der Schritt „Als App ablegen“ erklärt die Installation in Chrome und Edge und den Weg auf dem iPad. Die Trainingsspiele stehen in der Dateiliste, die Größe des ZIP ist berichtigt
+- **Scoreboards-ZIP**: Die Anleitung `LIESMICH.txt` erklärt, wie man das Training einblendet. Die Datei `uebergabe.html` kommt nicht mit hinein, sie wird im ZIP nicht gebraucht
+- **Funktionen**: „Eine Gruppe“ statt „Einzelgruppe“, wie in CueDesk
+
 ## 1.9.0 – 28.12.2026
 
 - Web-Adresse eines Vereins (z. B. www.cuedesk.de/musterverein): Statt „Diese Seite gibt es nicht“ steht dort der Name des Vereins mit dem Hinweis, dass er CueDesk nutzt, hier aber keine eigenen Inhalte bereitstellt. Hat der Verein eine Homepage eingetragen, führt ein Knopf dorthin. Alle anderen falschen Adressen zeigen weiter die Fehlerseite

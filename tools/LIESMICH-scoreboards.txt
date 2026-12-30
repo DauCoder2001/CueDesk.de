@@ -16,12 +16,19 @@ So geht's
 
 Dateien
 -------
-index.html        Startseite, Spielauswahl
-index_pool.html   Scoreboard 8/9/10-Ball
-index141.html     Scoreboard 14.1 endlos
-14.1_Log.html     Aufnahme-Protokoll zum 14.1-Scoreboard
-manifest.json     Vollbild ohne Adressleiste auf dem Tablet
-LICENSE           MIT-Lizenz
+index.html            Startseite, Spielauswahl
+index_pool.html       Scoreboard 8/9/10-Ball
+index141.html         Scoreboard 14.1 endlos
+14.1_Log.html         Aufnahme-Protokoll zum 14.1-Scoreboard
+index_training.html   Trainingsspiele
+manifest.json         Vollbild ohne Adressleiste auf dem Tablet
+LICENSE               MIT-Lizenz
+
+Training
+--------
+Der Knopf "Training" ist auf der Startseite zunächst ausgeblendet. Zum
+Einblenden im Board 8/9/10-Ball oder 14.1 endlos die Hilfe öffnen und oben
+"Training einblenden" antippen.
 
 Lizenz
 ------
