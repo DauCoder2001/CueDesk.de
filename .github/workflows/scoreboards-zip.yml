@@ -9,7 +9,8 @@ name: Scoreboards-ZIP
 # gebaut, eingecheckt und mit GitHub Pages veroeffentlicht.
 # Im ZIP: alle Dateien ausser README.md, .nojekyll und uebergabe.html (wirkt nur
 # unter daucoder2001.github.io), dazu LIESMICH.txt aus
-# tools/LIESMICH-scoreboards.txt. Von Hand: Actions -> Scoreboards-ZIP -> Run.
+# tools/LIESMICH-scoreboards.txt. Der Eintrag noindex faellt weg: Er gilt nur
+# der alten Adresse, nicht den Boards auf einer eigenen Website. Von Hand: Actions -> Scoreboards-ZIP -> Run.
 
 on:
   schedule:
@@ -61,6 +62,8 @@ jobs:
           unzip -q "$arbeit/quelle.zip" -d "$arbeit/aus"
           mv "$arbeit"/aus/scoreboards-* "$arbeit/billard-scoreboards"
           rm -f "$arbeit/billard-scoreboards/README.md" "$arbeit/billard-scoreboards/.nojekyll" "$arbeit/billard-scoreboards/uebergabe.html"
+          sed -i '/^<meta name="robots" content="noindex[^>]*>\r\?$/d' "$arbeit"/billard-scoreboards/*.html
+          if grep -l 'content="noindex' "$arbeit"/billard-scoreboards/*.html; then echo "::error::noindex steht noch in den Dateien fuer das ZIP."; exit 1; fi
           cp tools/LIESMICH-scoreboards.txt "$arbeit/billard-scoreboards/LIESMICH.txt"
           test -f "$arbeit/billard-scoreboards/LICENSE"
           test -f "$arbeit/billard-scoreboards/index.html"
